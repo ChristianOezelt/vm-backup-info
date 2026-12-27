@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>vm-backup</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1.2rem;color:#222;background:#fff}a{color:#0b57d0}@media(prefers-color-scheme:dark){body{color:#ddd;background:#1b1b1b}a{color:#8ab4f8}}</style></head><body>
+<h1>vm-backup</h1>
+<p>vm-backup is a private backup tool. It stores encrypted backups of its owner's own virtual machine in the owner's own Google Drive, using the open source programs <a href="https://rclone.org">rclone</a> and <a href="https://restic.net">restic</a>.</p>
+<p>It is used by one person and is not offered to anyone else.</p>
+<h2>Why it asks for Google Drive access</h2>
+<p>It creates, reads and deletes its own backup files. The permission it uses (<code>drive.file</code>) covers only files that vm-backup created itself. It cannot see anything else in the Drive.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body></html>
